@@ -1,0 +1,11 @@
+
+
+
+# Local secrets and environments
+.env
+.venv/
+__pycache__/
+.pytest_cache/
+
+# Runtime sandbox state
+sandbox/*.json

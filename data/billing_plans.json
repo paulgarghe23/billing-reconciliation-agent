@@ -1,0 +1,44 @@
+[
+    {
+      "plan_id": "P-101",
+      "customer_name": "Northwind Ltd",
+      "total_value": 96000,
+      "currency": "USD",
+      "cadence": "Monthly",
+      "start_date": "2025-01-01",
+      "entitlements": ["Analytics", "Support"],
+      "notes": "12-month SaaS; expected ~8000 USD per month."
+    },
+    {
+      "plan_id": "P-107",
+      "customer_name": "Contoso SA",
+      "total_value": 90000,
+      "currency": "USD",
+      "cadence": "Quarterly",
+      "start_date": "2025-03-01",
+      "entitlements": ["Analytics", "Premium Support"],
+      "notes": "Initial renewal term; superseded by P-107-A1 from 2025-07-01 (see amendment)."
+    },
+    {
+      "plan_id": "P-107-A1",
+      "customer_name": "Contoso SA",
+      "total_value": 100000,
+      "currency": "USD",
+      "cadence": "Quarterly",
+      "start_date": "2025-07-01",
+      "amends": "P-107",
+      "entitlements": ["Analytics", "Premium Support"],
+      "notes": "Amendment effective 2025-07-01. Quarterly target now 25000 USD."
+    },
+    {
+      "plan_id": "P-110",
+      "customer_name": "Fabrikam Inc",
+      "total_value": 120000,
+      "currency": "USD",
+      "cadence": "Annual",
+      "start_date": "2025-01-15",
+      "entitlements": ["Analytics", "Consulting"],
+      "notes": "Enterprise annual. Watch for entitlement coverage ('Analytics')."
+    }
+  ]
+  

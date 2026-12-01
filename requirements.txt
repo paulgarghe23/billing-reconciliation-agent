@@ -1,0 +1,10 @@
+langgraph
+langchain-core
+langchain-openai
+openai
+faiss-cpu
+rank-bm25
+numpy
+streamlit
+python-dotenv
+pytest

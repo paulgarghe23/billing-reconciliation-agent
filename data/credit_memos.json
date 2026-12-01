@@ -1,0 +1,12 @@
+[
+    {
+      "memo_id": "CM-300",
+      "plan_id": "P-107-A1",
+      "invoice_id": "I-9123",
+      "amount": 2000,
+      "currency": "USD",
+      "issue_date": "2025-09-20",
+      "reason": "FX overbilling adjustment (EUR→USD)"
+    }
+  ]
+  
